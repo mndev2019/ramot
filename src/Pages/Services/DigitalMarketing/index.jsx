@@ -1,11 +1,14 @@
 import React from 'react'
 import arrow from '../../../assets/Images/arrow.svg'
 import star from '../../../assets/Images/star.svg'
-import AboutDM from './AboutDM.JSX'
+
 import CompanyDM from './CompanyDM'
 import Tools from './Tools'
 import BusinessNeedsDM from './BusinessNeedsDM'
 import ContactDM from './ContactDM'
+
+import AboutDigitalMarketing from './AboutDigitalMarketing'
+
 const DigitalMarketing = () => {
     return (
         <>
@@ -14,7 +17,8 @@ const DigitalMarketing = () => {
                 <img src={star} className='absolute left-[20%] top-[38px] upDown-top ' />
                 <h2>Digital Marketing</h2>
             </section>
-            <AboutDM />
+          
+            <AboutDigitalMarketing/>
             <CompanyDM />
             <Tools/>
             <BusinessNeedsDM/>

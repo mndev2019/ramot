@@ -25,7 +25,7 @@ const stats = [
     },
 ];
 
-const AboutDM = () => {
+const AboutDigitalMarketing = () => {
     return (
         <section className="w-full bg-gradient-to-r from-[#f9f9ff] to-[#eef5ff] py-20 px-4 lg:px-16">
             {/* Heading */}
@@ -79,4 +79,4 @@ const AboutDM = () => {
     );
 };
 
-export default AboutDM;
+export default AboutDigitalMarketing;
